@@ -1,0 +1,14 @@
+C:\Users\leonardomeng\TesteMesa2\bin\Debug\net9.0\TesteMesa2.exe
+C:\Users\leonardomeng\TesteMesa2\bin\Debug\net9.0\TesteMesa2.deps.json
+C:\Users\leonardomeng\TesteMesa2\bin\Debug\net9.0\TesteMesa2.runtimeconfig.json
+C:\Users\leonardomeng\TesteMesa2\bin\Debug\net9.0\TesteMesa2.dll
+C:\Users\leonardomeng\TesteMesa2\bin\Debug\net9.0\TesteMesa2.pdb
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.AssemblyInfoInputs.cache
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.AssemblyInfo.cs
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.csproj.CoreCompileInputs.cache
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.dll
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\refint\TesteMesa2.dll
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.pdb
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.genruntimeconfig.cache
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\ref\TesteMesa2.dll
