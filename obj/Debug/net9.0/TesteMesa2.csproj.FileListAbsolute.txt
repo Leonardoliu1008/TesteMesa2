@@ -12,3 +12,4 @@ C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\refint\TesteMesa2.dll
 C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.pdb
 C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.genruntimeconfig.cache
 C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\ref\TesteMesa2.dll
+C:\Users\leonardomeng\TesteMesa2\obj\Debug\net9.0\TesteMesa2.sourcelink.json
